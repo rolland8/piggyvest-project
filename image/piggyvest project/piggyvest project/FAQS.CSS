@@ -1,0 +1,257 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    /* box-sizing: border-box;font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; */
+    font-family: "Momo Trust Display", sans-serif;
+
+}
+body{
+    background-color: #121b2d;
+}
+
+
+/* -------navbar-------- */
+.navbar1{
+    background-color: #f2f7f8;
+    width: 100%;
+    height: 12vh;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    /* z-index: 1; */
+    position:fixed ;
+    top: 0%;
+    margin-bottom: 2000px;
+    
+}
+.navbar1 span{
+    margin-left: 50px;
+}
+.navbar1 ul{
+    display: flex;
+    list-style: none;
+}
+.navbar1 ul li{
+    margin-left: 40px;
+
+}
+.navbar1 ul li a{
+    text-decoration: none;
+    color: #3e5061;
+    font-size: 20px;
+      
+}
+.navbtn{
+    background-color: black;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-left:200px;
+}
+.navbtn2{
+    padding: 10px 10px;
+    border-radius: 10px;
+    font-size: 16px;
+    border: 1px solid gray;
+  
+}
+ /* SECTION MAIN-------- */
+ .hero-section{
+    margin-top: 150PX;
+     border: 1px s0olid gray ;
+    width: 100%;
+ }
+ .hero{
+    display: flex;
+    gap: 600px;
+ }
+ .head-container{
+    display: flex;
+    color: white;
+    gap: 10px;
+    margin-left: 50px;
+ }
+ .input{
+    background-color: #060f21;
+    border: 1px solid gray;
+    border-radius: 20px;
+    width: 30%;
+
+ }
+ .hero-container{
+      background-color:#060f21;
+       border: 1px solid #060f21;
+      border-radius: 15px;
+      width: 100%;
+      height: 350vh;
+      margin-top: 50px;
+   
+ }
+  .nested-div1{
+    background-color: #060f21;
+    border-bottom:1px solid #828790;
+    color: #828790;
+    font-size: 20px;
+    margin:150px 50px 50px 50px;
+   
+ }
+   .nested-div{
+     border-bottom:1px solid #828790;
+    color: #828790;
+    font-size: 20px;
+    margin:20px 50px 50px 50px;
+   
+ }
+    .item{
+   padding:  0px 0px 10px 0px;
+   
+ }
+
+
+ .brand{
+    background-color: white;
+    border-radius: 10px;
+    width: 80%;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin: 200px 0px 0px 150px ;
+    position: absolute;
+    top: 2250px;
+ }
+
+
+
+.footer-head-section{
+     border: 1px dashed  #75b8ec;
+     background-color: #060f21;
+    
+
+}
+
+ .flex-container{
+    display: flex;
+    width: 100%;
+     gap: 30px;
+ }
+   .first{ 
+     width: 460px;
+     height: 62vh;
+     margin: 200px 0px 0px 0px ;
+ }
+   .center { 
+     width: 460px;
+     height: 62vh;
+     margin: 200px 0px 0px 0px ;
+ }
+ .center img{
+       width: 100px;
+       margin: 60px 0px 0px 159px ;
+ }
+ .center h1{
+       color: white;
+       padding: 20px 0px 20px 90px ;
+       font-size: 35px;
+       line-height: 30px;
+
+ }
+   .last {
+     width: 460px;
+     height: 62vh;
+       margin: 200px 0px 0px 0px ;
+ }
+    .last img {
+         padding: 0px 0px 0px 50px ;
+ }
+  .app-download-section{
+    border: 1px dashed  #75b8ec;
+    border-radius: 10px;
+    width: 80%;
+    height: 10vh;
+    text-align: center;
+    align-content: center;
+    margin-left: 59px;
+ }
+
+ .applestore{
+       background-color: blue;
+       border: none;
+       color:white ;
+       padding: 15px 20px 15px 40px ;
+       border-radius: 8px;
+
+ }
+ .api{
+    position: absolute;
+    top: 2970px;
+    left: 40%;
+ }
+ 
+ .google-playstore{
+         border: none;
+       padding: 15px 20px 15px 40px ;
+       border-radius: 8px;
+       margin-left: 10px;
+ }
+ .pti{
+       width: 30px;
+       position: absolute;
+       top: 2970px;
+       left: 52%;
+ }
+ .ul{
+    display: flex;
+    margin-top: 200px;
+ }
+ .listitem{
+      border: 1px dashed  #75b8ec;
+      width: 20%;
+      height: 50vh;
+ }
+  .listitem h4{
+    color: white;
+    padding: 20px 0px 0px 50px;
+
+ }
+ .listitem img{
+    padding: 20px 0px 0px 30px;
+
+ }
+ .listitem p{
+      color: #75b8ec;
+    padding: 20px 0px 0px 30px;
+
+ }
+   .listitem a{
+    display: block;
+     color: #75b8ec;
+    padding: 20px 0px 0px 50px;
+      text-decoration: none;
+    
+ }
+ .last-listitem{
+      border: 1px dashed #75b8ec;
+      width: 30%;
+ }
+ .last-listitem img{
+     color: #75b8ec;
+    padding: 20px 0px 0px 20px;
+ }
+ .last-listitem a{
+     color: #75b8ec;
+    padding: 50px 0px 0px 40px;
+    text-decoration: none;
+ }
+
+ .last-listitem p{
+     color: #75b8ec;
+    padding: 30px 0px 20px 40px;
+ }
+      
+       
